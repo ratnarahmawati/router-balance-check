@@ -1,0 +1,16 @@
+{
+  "profiles": [
+    {
+      "name": "ProviderA",
+      "url": "",
+      "tokenEnv": "ROUTER_BALANCE_A_TOKEN",
+      "balancePath": ""
+    },
+    {
+      "name": "ProviderB",
+      "url": "",
+      "tokenEnv": "ROUTER_BALANCE_B_TOKEN",
+      "balancePath": ""
+    }
+  ]
+}

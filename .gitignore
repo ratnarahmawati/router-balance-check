@@ -1,0 +1,7 @@
+.env
+.env.*
+profiles.json
+*.local.json
+*.log
+*.pem
+*.key
